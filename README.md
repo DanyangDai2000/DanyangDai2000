@@ -5,13 +5,13 @@
 [![Email](https://img.shields.io/badge/daidanyang2000%40163.com-1F6FEB?logo=gmail&logoColor=white)](mailto:daidanyang2000@163.com)
 
 - **MSc in Statistics**, University of California, Davis — GPA 3.681
-- **BSc in Statistics** (Honours programme), Shandong University, Weihai
-- Focus: factor models · multiple testing · Bayesian inference · finance × statistics
+- **BSc in Statistics**, Shandong University, Weihai — GPA 87.7
+- Focus: finance × statistics
 
 ## Currently
 
 - **pandaAI Quantitative Trading Contest (4th edition)** — 5 alpha factors submitted, ranked
-  **17 / 7,416** on the annual leaderboard as of 2026-12-07, theme *turnover × reversal*
+  **17 / 7,416** on the annual leaderboard as of 2026-12-07
   ![in progress](https://img.shields.io/badge/status-in%20progress-orange)
 
 ## Quant research
@@ -39,11 +39,11 @@ Reported as a negative result.
 
 ## Statistics & methods
 
-- **[bayesian-power-prior](https://github.com/DanyangDai2000/bayesian-power-prior)** · `2026.09` —
+- **[bayesian-power-prior](https://github.com/DanyangDai2000/bayesian-power-prior)** · `2023.06` —
   undergraduate thesis: setting the power-prior parameter α₀ from the overlap of historical and current
   response densities; Gibbs + Metropolis-Hastings, Geweke convergence diagnostics, four prior
   specifications compared. R.
-- **[modularity-multiplex](https://github.com/DanyangDai2000/modularity-multiplex)** · `2026.10` —
+- **[modularity-multiplex](https://github.com/DanyangDai2000/modularity-multiplex)** · `2021.10` —
   multilayer community detection by modularity optimisation (GenLouvain / multilayer PMM), validated on
   simulated and real networks. Team lead, MATLAB.
 - **[UC-Davis-STA-207-final-report-for-STAR-project](https://github.com/DanyangDai2000/UC-Davis-STA-207-final-report-for-STAR-project)**
@@ -52,12 +52,12 @@ Reported as a negative result.
 - **[UC-Davis-STA-250-final-report](https://github.com/DanyangDai2000/UC-Davis-STA-250-final-report)**
   · `2025.03` — independently discriminative signals in ADHD functional connectivity: graph neural
   networks, correlation versus causation, six statistical checks. Python.
-- **[stats-notes](https://github.com/DanyangDai2000/stats-notes)** · `2026.05 – 2026.09` — statistics
+- **[stats-notes](https://github.com/DanyangDai2000/stats-notes)** — statistics
   study notes, exported as PDFs.
 
 ## Product
 
-- **[proof-of-insight](https://github.com/DanyangDai2000/proof-of-insight)** · `2026.08 – 2026.09` —
+- **[proof-of-insight](https://github.com/DanyangDai2000/proof-of-insight)** · `2026.09` —
   PRoofInsight（证链）, SHE NiCEST "烈变" hackathon: 3rd place in the Sullivan "Proof of Insight" track
   (team TraceLab). Chains question → source → evidence → judgement → conclusion into a citable,
   challengeable record. TypeScript.
