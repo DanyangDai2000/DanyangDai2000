@@ -29,4 +29,4 @@
 
 ## 技能
 
-Python · R · SQL · Shell · Git · Linux · LaTeX · 统计建模 · 贝叶斯/MCMC · 机器学习 · 因果推断 · 时间序列 · 因子研究 · 回测框架
+Python · R · SQL · Shell · Git · Linux · LaTeX · 统计建模 · 贝叶斯/MCMC · 多重检验 · 机器学习 · 因果推断 · 面板数据 · 时间序列 · 因子研究 · 回测框架
