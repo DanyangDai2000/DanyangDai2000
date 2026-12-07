@@ -8,12 +8,12 @@
 
 ## 进行中
 
-- **第四届 pandaAI 量化交易大赛** —— 5 只核心因子已提交，10/07 综合榜单第 17，主题「换手 × 反转」
+- **第四届 pandaAI 量化交易大赛** —— 5 只核心因子已提交，12/07 综合积分榜（年度主榜）第 17 / 7416，主题「换手 × 反转」
 
 ## 项目
 
 - **加密货币多因子选币（Binance USDT-M 永续）** —— 日频横截面选币，PIT 池 + 前视双闸；37 因子、651 项试验账本、DSR / PBO / RC-SPA 多重检验；结论 No-Go → [crypto-multifactor](https://github.com/DanyangDai2000/crypto-multifactor)
-- **沪深 300 多因子选股策略（ML 升级版）** —— LightGBM/Ridge 因子合成 + walk-forward 回测，修复样本内偏差与幸存者偏差口径 → [ml-multifactor-quant-strategy](https://github.com/DanyangDai2000/ml-multifactor-quant-strategy)
+- **沪深 300 多因子选股策略（ML 升级版）** —— LightGBM/Ridge 因子合成 + walk-forward 验证；复查诊断出幸存者偏差与样本内信号，样本外 IC ±0.043（≈0） → [ml-multifactor-quant-strategy](https://github.com/DanyangDai2000/ml-multifactor-quant-strategy)
 - **贝叶斯幂先验毕业设计** —— 提出用历史/当前样本响应密度重叠度设定幂先验参数 α₀；Gibbs + Metropolis-Hastings 采样 + Geweke 收敛诊断 + 四种先验设定对照 → [bayesian-power-prior](https://github.com/DanyangDai2000/bayesian-power-prior)
 - **PRoofInsight** —— SHE NiCEST「烈变」千人黑客松作品，获沙利文「PROOF OF INSIGHT」赛道第三名（团队 TraceLab）→ [proof-of-insight](https://github.com/DanyangDai2000/proof-of-insight)
 - **STAR 数据集小班教学效应研究** —— 因果推断，UC Davis STA 207 课程报告 → [UC-Davis-STA-207-final-report-for-STAR-project](https://github.com/DanyangDai2000/UC-Davis-STA-207-final-report-for-STAR-project)
@@ -29,4 +29,4 @@
 
 ## 技能
 
-Python · R · SQL · Shell · Git · Linux · LaTeX · 统计建模 · 贝叶斯/MCMC · 机器学习 · 因果推断
+Python · R · SQL · Shell · Git · Linux · LaTeX · 统计建模 · 贝叶斯/MCMC · 机器学习 · 因果推断 · 时间序列 · 因子研究 · 回测框架
