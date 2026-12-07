@@ -39,6 +39,12 @@ Reported as a negative result.
 
 ## Statistics & methods
 
+- **[UC-Davis-STA-207-final-report-for-STAR-project](https://github.com/DanyangDai2000/UC-Davis-STA-207-final-report-for-STAR-project)**
+  · `2025.03` — causal inference on the Tennessee STAR class-size experiment: multiple regression,
+  quantile regression, robustness diagnostics. R.
+- **[UC-Davis-STA-250-final-report](https://github.com/DanyangDai2000/UC-Davis-STA-250-final-report)**
+  · `2025.03` — independently discriminative signals in ADHD functional connectivity: graph neural
+  networks, correlation versus causation, six statistical checks. Python.
 - **[bayesian-power-prior](https://github.com/DanyangDai2000/bayesian-power-prior)** · `2023.06` —
   undergraduate thesis: setting the power-prior parameter α₀ from the overlap of historical and current
   response densities; Gibbs + Metropolis-Hastings, Geweke convergence diagnostics, four prior
@@ -46,12 +52,6 @@ Reported as a negative result.
 - **[modularity-multiplex](https://github.com/DanyangDai2000/modularity-multiplex)** · `2021.10` —
   multilayer community detection by modularity optimisation (GenLouvain / multilayer PMM), validated on
   simulated and real networks. Team lead, MATLAB.
-- **[UC-Davis-STA-207-final-report-for-STAR-project](https://github.com/DanyangDai2000/UC-Davis-STA-207-final-report-for-STAR-project)**
-  · `2025.03` — causal inference on the Tennessee STAR class-size experiment: multiple regression,
-  quantile regression, robustness diagnostics. R.
-- **[UC-Davis-STA-250-final-report](https://github.com/DanyangDai2000/UC-Davis-STA-250-final-report)**
-  · `2025.03` — independently discriminative signals in ADHD functional connectivity: graph neural
-  networks, correlation versus causation, six statistical checks. Python.
 - **[stats-notes](https://github.com/DanyangDai2000/stats-notes)** — statistics
   study notes, exported as PDFs.
 
