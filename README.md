@@ -69,6 +69,4 @@ Reported as a negative result.
 
 ## Skills
 
-Python · R · SQL · Git · Linux/Shell · LaTeX · statistical modelling · Bayesian / MCMC · multiple
-testing · machine learning · causal inference · panel data · time series · factor research ·
-backtesting · performance attribution
+Python · R · statistical modelling · Bayesian / MCMC · machine learning · causal inference
