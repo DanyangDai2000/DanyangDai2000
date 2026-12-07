@@ -12,6 +12,7 @@
 
 ## 项目
 
+- **加密货币多因子选币（Binance USDT-M 永续）** —— 日频横截面选币，PIT 池 + 前视双闸；37 因子、651 项试验账本、DSR / PBO / RC-SPA 多重检验；结论 No-Go → [crypto-multifactor](https://github.com/DanyangDai2000/crypto-multifactor)
 - **沪深 300 多因子选股策略（ML 升级版）** —— LightGBM/Ridge 因子合成 + walk-forward 回测，修复样本内偏差与幸存者偏差口径 → [ml-multifactor-quant-strategy](https://github.com/DanyangDai2000/ml-multifactor-quant-strategy)
 - **贝叶斯幂先验毕业设计** —— 提出用历史/当前样本响应密度重叠度设定幂先验参数 α₀；Gibbs + Metropolis-Hastings 采样 + Geweke 收敛诊断 + 四种先验设定对照 → [bayesian-power-prior](https://github.com/DanyangDai2000/bayesian-power-prior)
 - **PRoofInsight** —— SHE NiCEST「烈变」千人黑客松作品，获沙利文「PROOF OF INSIGHT」赛道第三名（团队 TraceLab）→ [proof-of-insight](https://github.com/DanyangDai2000/proof-of-insight)
